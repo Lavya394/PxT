@@ -76,29 +76,9 @@ http://localhost:5173
 
 ---
 
-## 📸 Screenshots (Optional)
 
-*Add screenshots of your UI here*
 
----
 
-## 🔗 Backend Repository
-
-👉 Link your backend here (if available)
-
----
-
-## 📌 Status
-
-🚧 Project is currently under development
-
----
-
-## 👩‍💻 Author
-
-Lavya
-
----
 
 ## 💡 Future Improvements
 
